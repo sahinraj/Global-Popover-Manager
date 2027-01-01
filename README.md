@@ -1,7 +1,3 @@
-Here’s a **README.md** file for your GitHub project showcasing the **Global Popover Manager**:
-
----
-
 # Global Popover Manager in SwiftUI
 
 This project implements a **Global Popover Manager** in SwiftUI, providing a centralized system to manage multiple popovers or modals. The manager ensures that only one popover is open at a time, making the UI consistent and easy to control. With smooth animations and a reusable architecture, this project demonstrates advanced state management and clean design principles in SwiftUI.
